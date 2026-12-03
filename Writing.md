@@ -12,7 +12,7 @@ The material here generally consists of non-fiction essays written for a popular
 
 #### For *Epoché Magazine*
 
-["Learning to Read the Signs of Heaven: Plotinus on the Art and Philosophy of Divination."](https://epochemagazine.org/93/learning-to-read-the-signs-of-heaven-plotinus-on-the-art-and-philosophy-of-divination/) *Epoché Magazine* [Issue 93](https://epochemagazine.org/issues/93/). Published Jul. 31, 2026. 
+["Learning to Read the Signs of Heaven: Plotinus on the Art and Philosophy of Divination"](https://epochemagazine.org/93/learning-to-read-the-signs-of-heaven-plotinus-on-the-art-and-philosophy-of-divination/). *Epoché Magazine* [Issue 93](https://epochemagazine.org/issues/93/). Published Jul. 31, 2026. 
 
 * * *
 
