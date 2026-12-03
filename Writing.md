@@ -16,6 +16,12 @@ The material here generally consists of non-fiction essays written for a popular
 
 * * *
 
+#### For *Edge Effects*
+
+["Why Ancient Romans Thought the Elephant was the Smartest Animal"](https://edgeeffects.net/elephant-intelligence/). Published Dec. 3, 2026. 
+
+* * *
+
 #### For the *Journal of the History of Ideas Blog*
 
 [“The Dance of Reality: Plotinus and the Activity of the Whole”](https://www.jhiblog.org/2024/11/18/the-dance-of-reality-plotinus-and-the-activity-of-the-whole/). Published Nov. 18, 2024.
